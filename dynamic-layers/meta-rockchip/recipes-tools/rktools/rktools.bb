@@ -5,7 +5,6 @@ LICENSE = "CLOSED"
 inherit bin_package deploy
 
 SRC_URI = "file://flash.sh \
-        file://rkdeveloptool \
         file://upgrade_tool \
         "
 
@@ -18,7 +17,6 @@ do_install() {
 
 do_deploy() {
     install -d ${DEPLOYDIR}
-    install -m 0755 ${S}/rkdeveloptool ${DEPLOYDIR}/rkdeveloptool
     install -m 0755 ${S}/upgrade_tool ${DEPLOYDIR}/upgrade_tool
     install -m 0755 ${S}/flash.sh ${DEPLOYDIR}/flash.sh
 }
